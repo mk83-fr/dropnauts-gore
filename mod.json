@@ -1,0 +1,9 @@
+{
+  "id": "mickael.gore",
+  "name": "Gore & Démembrement",
+  "version": "0.1.0",
+  "description": "Effets visuels stylisés de démembrement et de sang à la mort des unités. F10 active ou désactive le gore.",
+  "author": "Mickael",
+  "files": {},
+  "script": "lanceur.js"
+}
