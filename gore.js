@@ -1,3 +1,4 @@
+import { $t } from "./langue.js?v=0.1.1";
 // Effets gore stylisés pour Dropnauts (beta).
 // F10 active/désactive les effets. Les véhicules sans corps articulé sont ignorés.
 
@@ -100,7 +101,7 @@ export default function setup(api) {
     ev.preventDefault();
     enabled = !enabled;
     const g = game();
-    if (g?.alert) g.alert("Gore " + (enabled ? "activé" : "désactivé"), "info", 3);
+    if (g?.alert) g.alert("Gore " + (enabled ? $t("activé") : $t("désactivé")), "info", 3);
   };
 
   scan();
